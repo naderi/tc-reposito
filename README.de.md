@@ -5,7 +5,10 @@
 Git im [Total Commander](https://www.ghisler.com) (Dateisystem-Plugin), 32 und 64 Bit.
 Reposito zeigt deine Git-Repositories als Dateisystem: die Arbeitskopie mit Statusspalte, Branches, den Commit-Verlauf sowie Commit, Pull, Push, Fetch und Klonen – direkt im Panel, mit den gewohnten Tasten des Total Commander. Es nutzt das installierte `git.exe` und funktioniert deshalb mit jedem Git-Dienst (GitHub, GitLab, Bitbucket, Gitea, eigener Server) und mit lokalen Repositories. Nativ, ohne Laufzeitumgebung, nichts zu installieren außer dem Plugin und Git.
 
-![Reposito im Total Commander: links die Arbeitskopie eines Repositories mit dem Git-Status jeder Datei, rechts der Commit-Verlauf](docs/screenshot.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">
+  <img src="docs/screenshot-light.png" alt="Reposito im Total Commander: links die Arbeitskopie eines Repositories mit dem Git-Status jeder Datei, rechts der Commit-Verlauf">
+</picture>
 
 ## Aufbau
 

@@ -5,7 +5,10 @@
 Git in [Total Commander](https://www.ghisler.com) (file system plugin), 32 and 64 bit.
 Reposito shows your Git repositories as a file system: the working copy with a status column, branches, the commit log, and commit, pull, push, fetch and clone – right in the panel, with Total Commander's own keys. It uses the installed `git.exe`, so it works with every Git service (GitHub, GitLab, Bitbucket, Gitea, your own server) and with local repositories. Native, no runtime, nothing to install besides the plugin and Git.
 
-![Reposito in Total Commander: the working copy of a repository with the Git status of each file on the left, the commit log on the right](docs/screenshot.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">
+  <img src="docs/screenshot-light.png" alt="Reposito in Total Commander: the working copy of a repository with the Git status of each file on the left, the commit log on the right">
+</picture>
 
 ## Layout
 
