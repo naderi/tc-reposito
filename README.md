@@ -56,10 +56,21 @@ Right-click *Reposito* in Network Neighborhood and choose *Properties…* (or pr
 | Section / key | Values | Meaning |
 |---|---|---|
 | `[Repos]` | `Name=C:\path\to\repo` | The repositories shown in the main folder |
-| `[Settings]` `Git` | path of `git.exe` | Only needed if Git is not found automatically |
+| `[Settings]` `Git` | path of `git.exe` | Only needed if Git is not found automatically; may use `%COMMANDER_PATH%` or be relative to the Total Commander folder |
 | `[Settings]` `OpenAsText` | `1` / `0` (default `0`) | Open diff, history and blame in the default text editor instead of Lister |
 | `[Settings]` `TextEditor` | path of a program | Editor for those files instead of the program that handles `.txt` |
 | `[Settings]` `RightClickMenu` | `1` / `0` (default `1`) | Show the Reposito menu on right click in a Reposito panel |
+
+## Portable use
+
+Reposito is portable together with a portable Total Commander: `Reposito.ini` is written next to `wincmd.ini`, so the settings and your repository list stay in the Total Commander folder. The only thing outside is `git.exe`: put [PortableGit or MinGit](https://git-scm.com/download/win) somewhere (for example next to Total Commander) and point `Git` to it. The path may start with `%COMMANDER_PATH%` (Total Commander's own folder) or be relative to that folder, so it keeps working when the drive letter changes:
+
+```ini
+[Settings]
+Git=%COMMANDER_PATH%\..\PortableGit\cmd\git.exe
+```
+
+Any other environment variable works as well. Without a `Git` entry, Reposito looks on the `PATH` and then in the usual Git for Windows folders. Repositories in `[Repos]` are stored as absolute paths.
 
 ## Languages
 

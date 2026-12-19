@@ -56,10 +56,21 @@ Die `Reposito.ini` (neben der `wincmd.ini`; ist dieser Ordner schreibgeschützt,
 | Abschnitt / Schlüssel | Werte | Bedeutung |
 |---|---|---|
 | `[Repos]` | `Name=C:\Pfad\zum\Repo` | Die Repositories im Hauptordner |
-| `[Settings]` `Git` | Pfad zur `git.exe` | Nur nötig, wenn Git nicht automatisch gefunden wird |
+| `[Settings]` `Git` | Pfad zur `git.exe` | Nur nötig, wenn Git nicht automatisch gefunden wird; darf `%COMMANDER_PATH%` enthalten oder relativ zum Total-Commander-Ordner sein |
 | `[Settings]` `OpenAsText` | `1` / `0` (Standard `0`) | Diff, Verlauf und Blame im Standard-Texteditor statt im Lister öffnen |
 | `[Settings]` `TextEditor` | Pfad eines Programms | Editor für diese Dateien statt des Programms für `.txt` |
 | `[Settings]` `RightClickMenu` | `1` / `0` (Standard `1`) | Reposito-Menü beim Rechtsklick in einem Reposito-Panel zeigen |
+
+## Portable Nutzung
+
+Reposito ist zusammen mit einem portablen Total Commander portabel: Die `Reposito.ini` liegt neben der `wincmd.ini`, Einstellungen und Repository-Liste bleiben also im Total-Commander-Ordner. Außerhalb liegt nur `git.exe`: Lege [PortableGit oder MinGit](https://git-scm.com/download/win) irgendwo ab (zum Beispiel neben dem Total Commander) und trage den Pfad bei `Git` ein. Er darf mit `%COMMANDER_PATH%` (Ordner des Total Commander) beginnen oder relativ zu diesem Ordner sein und funktioniert dann auch nach einem Wechsel des Laufwerksbuchstabens:
+
+```ini
+[Settings]
+Git=%COMMANDER_PATH%\..\PortableGit\cmd\git.exe
+```
+
+Jede andere Umgebungsvariable funktioniert ebenfalls. Ohne `Git`-Eintrag sucht Reposito im `PATH` und dann in den üblichen Git-for-Windows-Ordnern. Die Repositories unter `[Repos]` werden mit absoluten Pfaden gespeichert.
 
 ## Sprachen
 
