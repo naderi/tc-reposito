@@ -51,7 +51,7 @@ Rechtsklick auf *Reposito* in der Netzwerkumgebung und *Eigenschaften…* wähle
 - Diff, Verlauf und Blame im Standard-Texteditor öffnen,
 - das Reposito-Menü beim Rechtsklick zeigen.
 
-Die `Reposito.ini` (neben der `wincmd.ini`; ist dieser Ordner schreibgeschützt, neben dem Plugin) enthält die Einstellungen und deine Repository-Liste:
+Die `Reposito.ini` (im Ordner des Plugins; ist dieser schreibgeschützt, neben der `wincmd.ini`) enthält die Einstellungen und deine Repository-Liste:
 
 | Abschnitt / Schlüssel | Werte | Bedeutung |
 |---|---|---|
@@ -63,7 +63,7 @@ Die `Reposito.ini` (neben der `wincmd.ini`; ist dieser Ordner schreibgeschützt,
 
 ## Portable Nutzung
 
-Reposito ist zusammen mit einem portablen Total Commander portabel: Die `Reposito.ini` liegt neben der `wincmd.ini`, Einstellungen und Repository-Liste bleiben also im Total-Commander-Ordner. Außerhalb liegt nur `git.exe`: Lege [PortableGit oder MinGit](https://git-scm.com/download/win) irgendwo ab (zum Beispiel neben dem Total Commander) und trage den Pfad bei `Git` ein. Er darf mit `%COMMANDER_PATH%` (Ordner des Total Commander) beginnen oder relativ zu diesem Ordner sein und funktioniert dann auch nach einem Wechsel des Laufwerksbuchstabens:
+Reposito ist zusammen mit einem portablen Total Commander portabel: Die `Reposito.ini` liegt im Ordner des Plugins, Einstellungen und Repository-Liste wandern also mit (eine frühere neben der `wincmd.ini` wird beim ersten Start übernommen). Außerhalb liegt nur `git.exe`: Lege [PortableGit oder MinGit](https://git-scm.com/download/win) irgendwo ab (zum Beispiel neben dem Total Commander) und trage den Pfad bei `Git` ein. Er darf mit `%COMMANDER_PATH%` (Ordner des Total Commander) beginnen oder relativ zu diesem Ordner sein und funktioniert dann auch nach einem Wechsel des Laufwerksbuchstabens:
 
 ```ini
 [Settings]

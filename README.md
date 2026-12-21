@@ -51,7 +51,7 @@ Right-click *Reposito* in Network Neighborhood and choose *Properties…* (or pr
 - open diff, history and blame in the default text editor,
 - show the Reposito menu on right click.
 
-`Reposito.ini` (next to `wincmd.ini`; if that folder is read-only, next to the plugin) holds the settings and your repository list:
+`Reposito.ini` (in the plugin's folder; if that is read-only, next to `wincmd.ini`) holds the settings and your repository list:
 
 | Section / key | Values | Meaning |
 |---|---|---|
@@ -63,7 +63,7 @@ Right-click *Reposito* in Network Neighborhood and choose *Properties…* (or pr
 
 ## Portable use
 
-Reposito is portable together with a portable Total Commander: `Reposito.ini` is written next to `wincmd.ini`, so the settings and your repository list stay in the Total Commander folder. The only thing outside is `git.exe`: put [PortableGit or MinGit](https://git-scm.com/download/win) somewhere (for example next to Total Commander) and point `Git` to it. The path may start with `%COMMANDER_PATH%` (Total Commander's own folder) or be relative to that folder, so it keeps working when the drive letter changes:
+Reposito is portable together with a portable Total Commander: `Reposito.ini` lives in the plugin's folder, so the settings and your repository list travel with it (an earlier one next to `wincmd.ini` is taken over on the first start). The only thing outside is `git.exe`: put [PortableGit or MinGit](https://git-scm.com/download/win) somewhere (for example next to Total Commander) and point `Git` to it. The path may start with `%COMMANDER_PATH%` (Total Commander's own folder) or be relative to that folder, so it keeps working when the drive letter changes:
 
 ```ini
 [Settings]
